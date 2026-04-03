@@ -1,0 +1,9 @@
+node_modules/
+dist/
+server/refurn.db
+uploads/*.jpg
+uploads/*.png
+uploads/*.webp
+uploads/*.jpeg
+.env
+.DS_Store
